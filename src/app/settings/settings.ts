@@ -20,9 +20,9 @@ export class Settings implements OnInit {
   groupSize = Number.parseInt(localStorage.getItem('groupSize') || '5');
   pause = Number.parseInt(localStorage.getItem('pause') || '1');
   revealBefore = (localStorage.getItem('revealBefore') || 'false') === 'true';
-  tone = Number.parseInt(localStorage.getItem('tone') || '800');
+  tone = Number.parseInt(localStorage.getItem('tone') || '440');
   toneVolume = Number.parseFloat(localStorage.getItem('toneVolume') || '0.5');
-  voice: any = localStorage.getItem('voice');
+  voice: any = localStorage.getItem('voice')||"wait";
   voiceVolume = Number.parseFloat(localStorage.getItem('voiceVolume') || '0.5');
   voiceRate = Number.parseFloat(localStorage.getItem('voiceRate') || '1');
   wordSpeed = Number.parseInt(localStorage.getItem('wordSpeed') || '5');
@@ -34,9 +34,9 @@ export class Settings implements OnInit {
 
 
   constructor(private readonly fb: FormBuilder) {
-    const tones = [300, 440, 600, 800, 1000];
+    const tones = [300, 440, 600, 800, 880, 1000];
     if (!tones.includes(this.tone)) {
-      this.tone = 800;
+      this.tone = 440;
     }
     this.settingsForm = this.fb.group({
       'wordSpeed': new FormControl(this.wordSpeed, {
