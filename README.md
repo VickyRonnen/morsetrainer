@@ -10,7 +10,7 @@ During the development process of several months, I faced several challenges in 
 
 Of course, multiple version upgrades of Angular came along during those months. Those version upgrades were absorbed when they became available with very little effort. For me, it is the proof that being agile also means you have to be able to absorb changes in the ecosystem, and that this is possible with little effort. If you fail on this point, you are agile in name only and should seek a job outside of IT. Being hacked because of known vulnerabilities is a deliberate choice!
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
 
 ## Development server
 
